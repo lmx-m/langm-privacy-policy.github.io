@@ -29,13 +29,20 @@ Certain optional online features connect directly from your device to third-part
 | **Pixabay & GIPHY** (when contextual visuals are enabled) | Individual vocabulary keywords | Fetching optional contextual memory images/GIFs |
 | **YouTube** (when using YouTube Immersion) | Video URL / ID requested by the user | Loading embedded video playback and synced captions |
 | **Nostr Relays** (during P2P Internet Share) | Temporary WebRTC signaling data (IP address, SDP) for a 4-character room code | Establishing direct peer-to-peer transfer between sender and receiver |
+| **Your device's speech recognition service** (e.g. Google Speech Services; when you use the voice check) | Audio from your microphone while you are speaking | Turning speech into text to check it. langM does not record, store or upload the audio itself; the service may process it online under its provider's privacy policy |
 | **External AI Apps** (Perplexity, DuckDuckGo AI, ChatGPT — user-initiated) | User-approved story prompt text | Handing off a vocabulary story prompt to the external AI service chosen by the user |
 | **Google AdMob** (when ads are enabled) | Device advertising ID, ad interaction data (subject to regional consent) | Serving and measuring advertisements (disabled completely for minors under 18 and users in regulated jurisdictions without resolved age signals) |
 | **Google Play Age Signals** (Android, on-device only) | OS/Play Store age-bracket & parental-approval status | Enforcing age-appropriate features and regional legal compliance (never stored remotely, never shared, and never used for ads, profiling, or analytics) |
 | **RevenueCat** (when Pro subscriptions are enabled/purchased) | Anonymous app user ID, purchase receipts | Processing in-app subscriptions |
 | **Google Play / App Store** | Purchase history, crash reports (if opted in) | App distribution and diagnostics |
 
+_Note: In the current release, both advertisements (Google AdMob) and paid in-app subscriptions (RevenueCat) are disabled, so no advertising ID or subscription purchase data is collected or transmitted._
+
 Except as required for the user-initiated features listed above, we do **not** share your flashcards, reading documents, or vocabulary data with any third party. During **Internet Share**, your shared cards or folders are transmitted directly peer-to-peer between devices and never stored on our servers.
+
+### Microphone
+
+On Android, langM asks for the microphone permission the first time you use the voice check (**Speak**), and listens only while that check is running. If you refuse, the system's own voice input window is used instead.
 
 ## Children's & Minors' Privacy (COPPA, US State Laws & Brazil Digital ECA)
 
